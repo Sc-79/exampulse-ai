@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+pypdf
+chromadb
+sentence-transformers
+pydantic
+pydantic-settings
+python-multipart
+requests
+pandas
+plotly
+google-genai

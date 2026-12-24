@@ -1,0 +1,10 @@
+﻿venv/
+__pycache__/
+*.py[cod]
+.env
+data/raw_pdfs/*
+data/vector_store/*
+!data/raw_pdfs/.gitkeep
+!data/vector_store/.gitkeep
+.vscode/
+.pytest_cache/
